@@ -1,0 +1,12 @@
+runConfig:
+  cpu: 1
+  memoryMiB: 512
+  minInstances: 0
+  maxInstances: 4
+env:
+  - variable: NEXT_PUBLIC_API_URL
+    value: https://mission-x-backend-YOUR_HASH-uc.a.run.app
+    availability:
+      - BUILD
+      - RUNTIME
+
